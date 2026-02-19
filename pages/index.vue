@@ -11,7 +11,7 @@
         </p>
         <UButton
           size="xl"
-          color="white"
+          color="neutral"
           variant="solid"
           @click="scrollToContact"
         >
@@ -37,25 +37,25 @@
           </UFormGroup>
 
           <UFormGroup label="Message" name="message" required>
-            <UTextarea v-model="form.message" placeholder="Your message..." rows="4" />
+            <UTextarea v-model="form.message" placeholder="Your message..." :rows="4" />
           </UFormGroup>
 
-          <UButton type="submit" color="blue" size="lg" block :loading="submitting">
+          <UButton type="submit" color="primary" size="lg" block :loading="submitting">
             Send Message
           </UButton>
         </UForm>
 
         <UAlert
           v-if="showSuccess"
-          color="green"
+          color="success"
           title="Success!"
           description="Your message has been sent successfully."
           class="mt-6"
         />
-        
+
         <UAlert
           v-if="showError"
-          color="red"
+          color="error"
           title="Error"
           description="Something went wrong. Please try again."
           class="mt-6"
