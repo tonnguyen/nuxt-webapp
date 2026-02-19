@@ -6,7 +6,6 @@ export default defineNuxtConfig({
     compatibilityVersion: 4,
   },
   modules: ['@nuxt/ui'],
-  tailwindcss: {},
   vite: {
     vue: {
       script: {
